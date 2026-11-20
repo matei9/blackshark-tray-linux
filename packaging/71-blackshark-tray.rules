@@ -1,0 +1,3 @@
+# Grant the active local session access only to the headset's control interface.
+ACTION!="remove", SUBSYSTEM=="hidraw", KERNELS=="0003:1532:056[5E].*", ENV{ID_USB_INTERFACE_NUM}=="", IMPORT{builtin}="usb_id"
+ACTION!="remove", SUBSYSTEM=="hidraw", ENV{ID_USB_VENDOR_ID}=="1532", ENV{ID_USB_MODEL_ID}=="0565|056e", ENV{ID_USB_INTERFACE_NUM}=="03", TAG+="uaccess"

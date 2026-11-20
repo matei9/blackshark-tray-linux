@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>blackshark-tray.svg</file>
+        <file>71-blackshark-tray.rules</file>
+    </qresource>
+</RCC>
