@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=BlackShark Tray
+Comment=BlackShark V2 HyperSpeed battery and audio controls
+Exec=blackshark-tray
+Icon=blackshark-tray
+Terminal=false
+Categories=AudioVideo;Audio;
